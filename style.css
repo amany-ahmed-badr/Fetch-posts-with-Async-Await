@@ -1,0 +1,87 @@
+:root {
+    --bg-color: #6d6d6d;
+    --card-color: #1e1e1e;
+    --text-color: #ffffff;
+    --border: #333333;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.main-header {
+    background-color: #222222;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    margin: 0;
+    font-size: 24px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.post-item {
+    background-color: var(--card-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+}
+
+.user-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.user-img {
+    width: 35px;
+    height: 35px;
+    border-radius: 4px;
+    background-color: #444;
+}
+
+.user-name {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.post-content h2 {
+    font-size: 18px;
+    margin: 0 0 10px 0;
+}
+
+.post-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #ccc;
+}
+
+.replies-section {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid var(--border);
+}
+
+.reply-card {
+    background-color: #252525;
+    padding: 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.reply-card b {
+    color: var(--text-color);
+}
